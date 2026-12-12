@@ -40,7 +40,7 @@ services:
   # MC_HOST_local e o container reinicia até o MinIO aceitar conexões.
   minio-init:
     # cgr.dev/chainguard/minio-client:latest
-    image: cgr.dev/chainguard/minio-client@sha256:d8a93c5d335509ff353774eefec8f82fa2a2a975e800139702232d8be3dbe6b9
+    image: cgr.dev/chainguard/minio-client@sha256:968e5d0384070b670a1042207aed7f86eece5fb9e0f7cb5cfa81c9decb6b60e3
     depends_on:
       - minio
     environment:
